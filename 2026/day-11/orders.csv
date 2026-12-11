@@ -1,0 +1,121 @@
+id,note,occasion
+1,The moving van unloaded everything on Saturday. Update your address books: we have changed village. Thank you! Malo,moving
+2,"Until death do us part, in curly script. The honeymoon is in Lapland, so put a suitcase with hearts on it.",wedding
+3,"Recycled paper if you have it. Please print our new street name and number. Our letterbox has a new location. Best, Greta",moving
+4,"Just married, with tin cans rattling behind a sled. The honeymoon is in Lapland, so put a suitcase with hearts on it. Best, Lise",wedding
+5,My grandmother is in hospital.,get_well
+6,"For the happy couple walking down the aisle on Tuesday. Two elves, one veil, one priest and 2 guests.",wedding
+7,"Until death do us part, in curly script. The bridesmaids each get their own.",wedding
+8,We hope he is healthy and back on his feet in no time. We need 3 cards. A bandaged teddy bear would make him smile. Thank you! Malo,get_well
+9,"I will pick them up on Wednesday. To send before the 25th of December, with the gifts. A decorated fir tree with a shining star on top.",christmas
+10,Something cheerful for the patients of the children's ward. My grandmother is in hospital. Landscape format.,get_well
+11,"Sixty-five, and no more job at last.",retirement
+12,"Dear print shop, Sweet sixteen for my niece. My twins blow out their candles on Saturday.",birthday
+13,"Hey elves, The old sleigh mechanic is putting down his tools forever. She hangs up her apron after four decades.",retirement
+14,"Hey elves, He broke his leg skiing. A bandaged teddy bear would make him smile.",get_well
+15,"His last day at the office is Friday. Our oldest postman delivers his final letter on Friday. Thanks, Hugo",retirement
+16,"No rush. Sweet sixteen for my niece. My husband turns forty, be gentle. Thanks, Elsa",birthday
+17,"Peace and joy for the festive season. Cream paper, matt finish. Season's greetings and happy holidays to all our clients.",christmas
+18,"My grandmother is in hospital. He is on the mend, but the plaster cast stays for a month.",get_well
+19,"Season's greetings and happy holidays to all our clients. Santa stuck in a chimney, the kids love it.",christmas
+20,"Dear print shop, He proposed on a sleigh, she accepted, now we need invitations. For the happy couple walking down the aisle on Saturday. Glossy finish please.",wedding
+21,"Hello, Our letterbox has a new location. We unpacked the last moving box in the new living room yesterday.",moving
+22,"We unpacked the last moving box in the new living room yesterday. The moving van unloaded everything on Friday. We need 210 cards. Best, Hugo",moving
+23,Our oldest postman delivers his final letter on Sunday. The old sleigh mechanic is putting down his tools forever. Send the proof to my sleigh mailbox.,retirement
+24,We unpacked the last moving box in the new living room yesterday. The landlord gave us the keys at last. Landscape format.,moving
+25,"My husband turns forty, be gentle. One more candle than last year, the cake is getting crowded.",birthday
+26,Hi! My grandmother is in hospital. Something cheerful for the patients of the children's ward.,get_well
+27,Gold ink if possible. For the happy couple walking down the aisle on Saturday.,wedding
+28,"Hello, The bridesmaids each get their own. Until death do us part, in curly script. Best, Ingrid",wedding
+29,"Hope the cough goes away, signed the choir. Something cheerful for the patients of the children's ward.",get_well
+30,The landlord gave us the keys at last. Update your address books: we have changed village.,moving
+31,"To send before the 25th of December, with the gifts. For Christmas Eve, when everybody opens the envelopes. Same font as last time.",christmas
+32,"He is on the mend, but the plaster cast stays for a month. Your moving designs in the window are nice, but this is something else. He broke his leg skiing.",get_well
+33,"Dear print shop, Santa stuck in a chimney, the kids love it. Our end-of-year family letter goes inside, with the winter photo.",christmas
+34,No rush. Something cheerful for the patients of the children's ward.,get_well
+35,"Glossy finish please. She hates being reminded of her age, so no numbers! For my grandson, who will be 30 on Thursday.",birthday
+36,"We unpacked the last moving box in the new living room yesterday. Come and see our new nest, we settled in last week.",moving
+37,The old sleigh mechanic is putting down his tools forever.,retirement
+38,"Dear print shop, My grandmother is in hospital. He broke his leg skiing.",get_well
+39,"Just married, with tin cans rattling behind a sled. The bridesmaids each get their own.",wedding
+40,"Square format, not too big. We swapped the igloo for a chalet with a real roof.",moving
+41,"Come and see our new nest, we settled in last week. We swapped the igloo for a chalet with a real roof.",moving
+42,"Sixty-five, and no more job at last.",retirement
+43,"I'll come back for get-well cards later. My husband turns forty, be gentle. Getting old is mandatory, but presents help.",birthday
+44,"Landscape format. Getting old is mandatory, but presents help. She turns 89 next week.",birthday
+45,We unpacked the last moving box in the new living room yesterday. We swapped the igloo for a chalet with a real roof.,moving
+46,"She hates being reminded of her age, so no numbers! Envelopes included please.",birthday
+47,"To send before the 25th of December, with the gifts. Season's greetings and happy holidays to all our clients. Envelopes included please.",christmas
+48,"Update your address books: we have changed village. We swapped the igloo for a chalet with a real roof. Square format, not too big.",moving
+49,"34 years of loyal service at the forge. Our oldest postman delivers his final letter on Friday. Best, Malo",retirement
+50,"Hey elves, His last day at the office is Monday. The old sleigh mechanic is putting down his tools forever.",retirement
+51,"Square format, not too big. The landlord gave us the keys at last. Our letterbox has a new location.",moving
+52,"Hope the cough goes away, signed the choir. Feel better, with a bowl of soup on the front. We need 4 cards.",get_well
+53,"Update your address books: we have changed village. Square format, not too big. Come and see our new nest, we settled in last week.",moving
+54,"One more candle than last year, the cake is getting crowded. My sister ordered retirement cards here too. She turns 20 next week. I pay on delivery.",birthday
+55,Hi! The moving van unloaded everything on Tuesday. Please print our new street name and number.,moving
+56,He broke his leg skiing. My grandmother is in hospital.,get_well
+57,The moving van unloaded everything on Thursday. Please print our new street name and number. My sister ordered wedding cards here too.,moving
+58,His last day at the office is Friday. Recycled paper if you have it. Our oldest postman delivers his final letter on Monday.,retirement
+59,"Update your address books: we have changed village. We unpacked the last moving box in the new living room yesterday. Best, Tom",moving
+60,Recycled paper if you have it. My grandmother is in hospital. Something cheerful for the patients of the children's ward. Sven,get_well
+61,"Dear print shop, My husband turns forty, be gentle. She turns 48 next week.",birthday
+62,"Send the proof to my sleigh mailbox. The bridesmaids each get their own. He proposed on a sleigh, she accepted, now we need invitations.",wedding
+63,"Last year you printed our wedding cards, lovely work. The moving van unloaded everything on Friday. We swapped the igloo for a chalet with a real roof.",moving
+64,For the happy couple walking down the aisle on Thursday. The bridesmaids each get their own.,wedding
+65,The landlord gave us the keys at last. Our letterbox has a new location.,moving
+66,"Season's greetings and happy holidays to all our clients. Best, Nora",christmas
+67,"Hi! Season's greetings and happy holidays to all our clients. Ho ho ho on the front, nothing else. Thank you! Lise",christmas
+68,Same font as last time. We unpacked the last moving box in the new living room yesterday.,moving
+69,"My twins blow out their candles on Saturday. She hates being reminded of her age, so no numbers! Thank you! Rosa",birthday
+70,"My twins blow out their candles on Tuesday. Getting old is mandatory, but presents help. Thanks, Tom",wedding
+71,The bridesmaids each get their own. I pay on delivery.,wedding
+72,Update your address books: we have changed village. We swapped the igloo for a chalet with a real roof.,moving
+73,"No rush. I'll come back for get-well cards later. He proposed on a sleigh, she accepted, now we need invitations.",wedding
+74,"Hi! He is on the mend, but the plaster cast stays for a month.",get_well
+75,Our letterbox has a new location. We unpacked the last moving box in the new living room yesterday. I will pick them up on Friday.,moving
+76,"He broke his leg skiing. Something cheerful for the patients of the children's ward. Best, Tom",get_well
+77,She hangs up her apron after four decades. 36 years of loyal service at the forge.,retirement
+78,He stops working on Tuesday to enjoy his grandchildren full time. She hangs up her apron after four decades.,retirement
+79,The landlord gave us the keys at last. I pay on delivery. The moving van unloaded everything on Thursday.,moving
+80,"Same font as my moving order, please. The old sleigh mechanic is putting down his tools forever. She hangs up her apron after four decades. Thanks, Anton",retirement
+81,"His last day at the office is Thursday. She hangs up her apron after four decades. Best, Leo",retirement
+82,Please print our new street name and number. We unpacked the last moving box in the new living room yesterday.,moving
+83,We hope he is healthy and back on his feet in no time. A bandaged teddy bear would make him smile.,get_well
+84,"Folded cards, blank inside. He proposed on a sleigh, she accepted, now we need invitations. The bridesmaids each get their own.",wedding
+85,"Dear print shop, Getting old is mandatory, but presents help. Thanks, Pavel",birthday
+86,A decorated fir tree with a shining star on top. I pay on delivery.,christmas
+87,"Season's greetings and happy holidays to all our clients. Ho ho ho on the front, nothing else. Yuki",christmas
+88,"Season's greetings and happy holidays to all our clients. Thanks, Anton",christmas
+89,"She hates being reminded of her age, so no numbers! Same font as my get-well order, please. My twins blow out their candles on Friday.",birthday
+90,Please print our new street name and number.,moving
+91,"Santa stuck in a chimney, the kids love it. For Christmas Eve, when everybody opens the envelopes.",christmas
+92,We hope he is healthy and back on his feet in no time. Something cheerful for the patients of the children's ward.,get_well
+93,"His last day at the office is Thursday. Please deliver before Tuesday. Sixty-five, and no more job at last. Thank you! Yuki",retirement
+94,"My twins blow out their candles on Saturday. My husband turns forty, be gentle.",birthday
+95,"Good morning, Ho ho ho on the front, nothing else. Santa stuck in a chimney, the kids love it. Cheers, Malo",christmas
+96,"For my grandson, who will be 40 on Tuesday. She hates being reminded of her age, so no numbers! Best, Rosa",birthday
+97,"A decorated fir tree with a shining star on top. Santa stuck in a chimney, the kids love it.",christmas
+98,"Hey elves, Our oldest postman delivers his final letter on Tuesday. The end of 38 years on the assembly line. Leo",retirement
+99,"We unpacked the last moving box in the new living room yesterday. Landscape format. Cheers, Pavel",moving
+100,"She turns 80 next week. My husband turns forty, be gentle. Thank you! Tom",birthday
+101,"He is on the mend, but the plaster cast stays for a month. We hope he is healthy and back on his feet in no time.",get_well
+102,"Come and see our new nest, we settled in last week.",moving
+103,"Good morning, Something cheerful for the patients of the children's ward. We need 230 cards. My grandmother is in hospital.",get_well
+104,"Just married, with tin cans rattling behind a sled.",wedding
+105,"Feel better, with a bowl of soup on the front. Hope the cough goes away, signed the choir.",get_well
+106,He stops working on Saturday to enjoy his grandchildren full time. She hangs up her apron after four decades. Thank you! Tom,retirement
+107,"Ho ho ho on the front, nothing else. For Christmas Eve, when everybody opens the envelopes. I'll come back for moving cards later. Thanks, Ingrid",christmas
+108,"He stops working on Tuesday to enjoy his grandchildren full time. The old sleigh mechanic is putting down his tools forever. Kraft envelopes, sealed with wax.",retirement
+109,"Square format, not too big. The end of 32 years on the assembly line. 45 years of loyal service at the forge.",retirement
+110,The landlord gave us the keys at last. Update your address books: we have changed village.,moving
+111,We unpacked the last moving box in the new living room yesterday. The moving van unloaded everything on Friday. Glossy finish please.,moving
+112,We unpacked the last moving box in the new living room yesterday. The moving van unloaded everything on Sunday. Please deliver before Monday.,moving
+113,"Good morning, We hope he is healthy and back on his feet in no time. Feel better, with a bowl of soup on the front. I pay on delivery.",get_well
+114,"Good morning, Same font as last time. Hope the cough goes away, signed the choir. Something cheerful for the patients of the children's ward.",get_well
+115,"Good morning, Something cheerful for the patients of the children's ward. He broke his leg skiing. Thank you! Ingrid",get_well
+116,We unpacked the last moving box in the new living room yesterday. The moving van unloaded everything on Friday. Landscape format.,moving
+117,"The honeymoon is in Lapland, so put a suitcase with hearts on it. Two elves, one veil, one priest and 4 guests.",wedding
+118,"Two elves, one veil, one priest and 240 guests. For the happy couple walking down the aisle on Tuesday.",wedding
+119,"The honeymoon is in Lapland, so put a suitcase with hearts on it.",wedding
+120,"Hope the cough goes away, signed the choir. Your Christmas designs in the window are nice, but this is something else. He broke his leg skiing. Envelopes included please.",get_well
