@@ -48,7 +48,7 @@ def code_features(rows):
 
 def solve_star_1(day):
     tr = read_images(day / "keys.csv")
-    tst = read_images(day / "keys_to_read.csv")
+    tst = read_images(day / "keys-to-read.csv")
     mod = SVC(C=10)
     mod.fit(key_features(tr), [r["label"] for r in tr])
     return mod.predict(key_features(tst))
@@ -56,7 +56,7 @@ def solve_star_1(day):
 
 def solve_star_2(day):
     tr = read_images(day / "codes.csv")
-    tst = read_images(day / "codes_to_read.csv")
+    tst = read_images(day / "codes-to-read.csv")
     lab = [ch for r in tr for ch in r["label"]]
     mod = SVC(C=12, cache_size=256)
     mod.fit(code_features(tr), lab)

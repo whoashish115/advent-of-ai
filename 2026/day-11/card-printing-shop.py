@@ -103,7 +103,7 @@ def classify(txt, guess, labs):
 
 def solve(day, s2):
     tr = pd.read_csv(day / "orders.csv")
-    src = "queue_night.csv" if s2 else "queue.csv"
+    src = "queue-night.csv" if s2 else "queue.csv"
     tst = pd.read_csv(day / src)
     labs = set(RULE) if s2 else set(tr["occasion"])
     mod = card_model()

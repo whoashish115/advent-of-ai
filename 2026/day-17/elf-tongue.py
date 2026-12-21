@@ -131,7 +131,7 @@ def rows(fn):
 
 
 def solve_star_1(day):
-    ans = [translate(r["elvish"]) for r in rows(day / "notes_to_translate.csv")]
+    ans = [translate(r["elvish"]) for r in rows(day / "notes-to-translate.csv")]
     (day / "answer-1.txt").write_text("\n".join(ans) + "\n", encoding="utf-8")
     print(f"Saved {len(ans)} translations to answer-1.txt.")
 

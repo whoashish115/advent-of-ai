@@ -9,8 +9,8 @@ from sklearn.tree import DecisionTreeClassifier
 
 
 def solve_star_1(day):
-    tr = pd.read_csv(day / "bertil_log.csv")
-    tst = pd.read_csv(day / "new_batch.csv")
+    tr = pd.read_csv(day / "bertil-log.csv")
+    tst = pd.read_csv(day / "new-batch.csv")
     cols = ["paint_gloss", "wobble_deg", "seam_mm"]
 
     # A shallow tree learns Bertil's cutoffs from the labeled toys.
@@ -82,8 +82,8 @@ def predict_night(tr, tst):
 
 
 def solve_star_2(day):
-    tr = pd.read_csv(day / "night_log.csv")
-    tst = pd.read_csv(day / "night_batch.csv")
+    tr = pd.read_csv(day / "night-log.csv")
+    tst = pd.read_csv(day / "night-batch.csv")
     ans = tst[["id"]].copy()
     ans["p"] = predict_night(tr, tst)
     ans.to_csv(day / "answer-2.csv", index=False, float_format="%.6f")

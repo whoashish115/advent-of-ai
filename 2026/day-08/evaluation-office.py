@@ -113,17 +113,17 @@ def predict_returns(tr, tst):
 
 
 def solve_star_1(day):
-    with (day / "returns_2025.csv").open(encoding="utf-8-sig", newline="") as f:
+    with (day / "returns-2025.csv").open(encoding="utf-8-sig", newline="") as f:
         ans = find_leak(list(csv.DictReader(f)))
     (day / "answer-1.txt").write_text(f"{ans}\n", encoding="utf-8")
     print(ans)
 
 
 def solve_star_2(day):
-    tr = pd.read_csv(day / "returns_2025.csv")
-    fam = pd.read_csv(day / "families_2025.csv")[["id", "family_id"]]
+    tr = pd.read_csv(day / "returns-2025.csv")
+    fam = pd.read_csv(day / "families-2025.csv")[["id", "family_id"]]
     tr = tr.merge(fam, on="id", validate="one_to_one")
-    tst = pd.read_csv(day / "gifts_2026.csv")
+    tst = pd.read_csv(day / "gifts-2026.csv")
     ans = tst[["id"]].copy()
     ans["returned"] = (predict_returns(tr, tst) >= 0.5).astype(int)
     ans.to_csv(day / "answer-2.csv", index=False)

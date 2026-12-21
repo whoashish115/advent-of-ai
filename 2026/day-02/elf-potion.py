@@ -63,7 +63,7 @@ def solve(day, s2):
     l1, l2, l3 = net["layers"]
     gift = net["outputs"]
 
-    ref = read_columns(day / "reference_letter.csv", FEAT)[0]
+    ref = read_columns(day / "reference-letter.csv", FEAT)[0]
     dose = read_columns(day / "lab.csv", INGS)
     obs = read_columns(day / "lab.csv", ACTS)
 
@@ -73,7 +73,7 @@ def solve(day, s2):
     ge = eff @ np.array(l3["weight"]).T
 
     if s2:
-        let = read_columns(day / "my_letter.csv", FEAT)[0]
+        let = read_columns(day / "my-letter.csv", FEAT)[0]
         scr = linear(second_layer(let, l1, l2), l3)
         return best_recipe(scr, ge, gift.index("zelda"), cap=1.3)
 

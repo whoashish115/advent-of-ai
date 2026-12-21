@@ -20,7 +20,7 @@ def reply(tab, log):
 
 def solve_star_1(day):
     tab = read_csv(day / "payoffs.csv")
-    log = read_csv(day / "stables_log.csv")
+    log = read_csv(day / "stables-log.csv")
     m, g = reply(tab, log)
     ans = f"{m} ; {g:.4f}"
     (day / "answer-1.txt").write_text(ans + "\n", encoding="utf-8")

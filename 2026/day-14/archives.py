@@ -127,4 +127,4 @@ if __name__ == "__main__":
     arc = read_csv(day / "archive.csv")
     idx = [(r["id"], clues(r["text"])) for r in arc]
     solve(day, idx, "queries.csv", "answer-1.csv")
-    solve(day, idx, "queries_tonight.csv", "answer-2.csv", night=True)
+    solve(day, idx, "queries-tonight.csv", "answer-2.csv", night=True)

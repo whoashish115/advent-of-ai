@@ -70,7 +70,7 @@ def choose_test(r, ds, draws):
 def solve_star_2(day):
     ds = read_csv(day / "diseases.csv")
     rs = read_csv(day / "tonight.csv")
-    cs = read_csv(day / "past_cases.csv")
+    cs = read_csv(day / "past-cases.csv")
     draws = test_draws(cs, [d["disease"] for d in ds])
     ans = [(r["id"], *choose_test(r, ds, draws)) for r in rs]
     write_csv(day / "answer-2.csv", ("id", "test"), ((i, t) for i, t, _ in ans))

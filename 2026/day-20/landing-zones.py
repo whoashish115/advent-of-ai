@@ -79,9 +79,9 @@ def infer(net, ims, tf, k=0, bs=32):
 
 
 def read_images(day, weather):
-    with (day / f"zones_{weather}.csv").open(encoding="utf-8", newline="") as f:
+    with (day / f"zones-{weather}.csv").open(encoding="utf-8", newline="") as f:
         rs = list(csv.DictReader(f))
-    with ZipFile(day / f"photos_{weather}.zip") as z:
+    with ZipFile(day / f"photos-{weather}.zip") as z:
         ims = [Image.open(BytesIO(z.read(r["file"]))).convert("RGB") for r in rs]
     return rs, ims
 
@@ -113,7 +113,7 @@ def solve_star_2(day, net, rn):
     emb = torch.nn.Sequential(*list(net.children())[:-1], torch.nn.Flatten(1))
     tf = transform(144, 149)
     ps = []
-    with np.load(day / "winter_head.npz") as head:
+    with np.load(day / "winter-head.npz") as head:
         for k in range(4):
             aug = [dehaze(im, k).rotate(90 * k) for im in ims]
             x = infer(emb, aug, tf, bs=64)

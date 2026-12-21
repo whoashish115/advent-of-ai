@@ -151,7 +151,7 @@ def main():
 
     x = (read_images(day / "surveyed.csv", "pixels") - 6) / 2
     y = read_images(day / "surveyed.csv", "mask")
-    tst = (read_images(day / "to_clear.csv", "pixels") - 6) / 2
+    tst = (read_images(day / "to-clear.csv", "pixels") - 6) / 2
     mod, cut = train(x, y, args.epochs, dev)
     ans = predict(mod, tst, dev, tta=True) >= cut
     rows = ["".join(map(str, row)) for row in ans.flatten(1).int().tolist()]

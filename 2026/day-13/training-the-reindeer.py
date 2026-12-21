@@ -125,8 +125,8 @@ def add_bell(p, cfg, end):
 
 
 def solve_star_2(day):
-    cfg = json.loads((day / "big_lake.json").read_text())
-    tr = np.array(list(read_log(day / "big_logbook.csv")))
+    cfg = json.loads((day / "big-lake.json").read_text())
+    tr = np.array(list(read_log(day / "big-logbook.csv")))
     p, end = fit_big_lake(tr, cfg)
     q, r = add_bell(p, cfg, end)
     pol, v = best_policy(q, r, cfg["gamma"])

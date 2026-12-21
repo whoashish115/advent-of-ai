@@ -34,7 +34,7 @@ def test_list(p, shr=SHR):
 
 def solve_star_1(day):
     tr = pd.read_csv(day / "records.csv")
-    tst = pd.read_csv(day / "new_patients.csv")
+    tst = pd.read_csv(day / "new-patients.csv")
     ans = tst[["id"]].copy()
     ans["test"] = test_list(fever_risk(tr, tst))
     ans.to_csv(day / "answer-1.csv", index=False)
@@ -87,8 +87,8 @@ def december_risk(tr, src, tst):
 
 def solve_star_2(day):
     tr = pd.read_csv(day / "records.csv")
-    src = pd.read_csv(day / "new_patients.csv")
-    tst = pd.read_csv(day / "december_week.csv")
+    src = pd.read_csv(day / "new-patients.csv")
+    tst = pd.read_csv(day / "december-week.csv")
     p = december_risk(tr, src, tst)
 
     # Test when 1 - p is cheaper than the expected 30 * p days lost.

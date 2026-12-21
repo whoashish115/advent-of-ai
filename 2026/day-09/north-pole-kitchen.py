@@ -101,10 +101,10 @@ def main():
     cli.add_argument("--star-2", action="store_true", help="find the contest recipe")
     args = cli.parse_args()
     day = Path(__file__).resolve().parent
-    df = pd.read_csv(day / "daily_batches.csv")
+    df = pd.read_csv(day / "daily-batches.csv")
 
     if args.star_2:
-        tst = pd.read_csv(day / "test_kitchen.csv")
+        tst = pd.read_csv(day / "test-kitchen.csv")
         tr = pd.concat([tst, df.assign(bake_min=12, oven_c=180)], ignore_index=True)
         b, pv = fit_kitchen(tr)
         rec = best_recipe(b, pv)

@@ -53,16 +53,16 @@ def stamp_features(df):
 
 
 def solve_star_1(day):
-    tr = pd.read_csv(day / "wrap_catalog.csv")
-    tst = pd.read_csv(day / "wrap_new.csv")
+    tr = pd.read_csv(day / "wrap-catalog.csv")
+    tst = pd.read_csv(day / "wrap-new.csv")
     mod = SVC(C=10)
     mod.fit(features(tr), tr["label"])
     return mod.predict(features(tst))
 
 
 def solve_star_2(day):
-    tr = pd.read_csv(day / "stamp_catalog.csv")
-    tst = pd.read_csv(day / "stamp_new.csv")
+    tr = pd.read_csv(day / "stamp-catalog.csv")
+    tst = pd.read_csv(day / "stamp-new.csv")
     mod = make_pipeline(DictVectorizer(), LogisticRegression(C=5, max_iter=300))
     mod.fit(stamp_features(tr), tr["label"])
     return mod.predict(stamp_features(tst))

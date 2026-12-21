@@ -84,7 +84,7 @@ def best_guess(by, rej):
 
 
 def solve_star_1(day, ok=None):
-    by = read_flights(day / "trial_flights.csv")
+    by = read_flights(day / "trial-flights.csv")
     n = sum(map(len, by.values()))
     if n > LIM:
         raise ValueError(f"Found {n} flight scores. The limit is {LIM}.")
@@ -126,8 +126,8 @@ def relay_scores(log, legs):
 
 
 def solve_star_2(day):
-    log = read_weather(day / "relay_logbook.csv")
-    legs = sorted(read_weather(day / "route_legs.csv"), key=lambda r: int(r["leg"]))
+    log = read_weather(day / "relay-logbook.csv")
+    legs = sorted(read_weather(day / "route-legs.csv"), key=lambda r: int(r["leg"]))
     sc = relay_scores(log, legs)
     ans = ", ".join(max(sc, key=lambda tm: sc[tm][i]) for i in range(len(legs)))
     (day / "answer-2.txt").write_text(ans + "\n", encoding="utf-8")

@@ -50,7 +50,7 @@ def flag_sessions(by):
 
 
 def solve_star_1(day):
-    by = read_log(day / "badge_log.csv")
+    by = read_log(day / "badge-log.csv")
     ans = flag_sessions(by)
     (day / "answer-1.txt").write_text("\n".join(map(str, ans)) + "\n", encoding="utf-8")
     print(f"Saved {len(ans)} flagged sessions to answer-1.txt.")
@@ -204,7 +204,7 @@ def copy_sessions(days, ds):
 
 
 def solve_star_2(day):
-    rs = read_week(day / "week_log.csv")
+    rs = read_week(day / "week-log.csv")
     ds = dist_map(day / "doors.csv")
     off = clock_offsets(rs)
     ans = copy_sessions(week_days(rs, off), ds)
