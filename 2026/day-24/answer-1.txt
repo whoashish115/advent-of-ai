@@ -1,0 +1,1 @@
+S, S, N, W, W, S, E, W, N, S, N, E
